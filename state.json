@@ -54,7 +54,10 @@
     "kind": "정기점검",
     "new_end": "2026-12-09T09:00:00+09:00",
     "seen": "2026-12-09T04:27:11.201100+09:00",
-    "sent": {},
+    "sent": {
+      "pre": true,
+      "start": true
+    },
     "start": "2026-12-09T05:00:00+09:00",
     "title": "12월 9일(수) 서비스 정기점검 및 홈페이지 점검 안내",
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16634&countryType=ko-KR"
