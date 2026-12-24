@@ -53,7 +53,7 @@
     "end": "2026-12-23T09:00:00+09:00",
     "kind": "정기점검",
     "new_end": "2026-12-23T09:00:00+09:00",
-    "seen": "2026-12-24T16:30:52.157411+09:00",
+    "seen": "2026-12-25T00:06:38.563959+09:00",
     "sent": {
       "end": true,
       "pre": true,
@@ -64,15 +64,19 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16753&countryType=ko-KR"
   },
   "16781": {
-    "completed": false,
-    "done_at": null,
+    "completed": true,
+    "done_at": "2026-12-24T18:00:00+09:00",
     "end": "2026-12-24T18:00:00+09:00",
     "kind": "통합 거래소 점검",
     "new_end": "2026-12-24T18:00:00+09:00",
-    "seen": "2026-12-24T16:30:52.157411+09:00",
-    "sent": {},
+    "seen": "2026-12-25T00:06:38.563959+09:00",
+    "sent": {
+      "end": true,
+      "pre": true,
+      "start": true
+    },
     "start": "2026-12-24T17:40:00+09:00",
-    "title": "12월 24일(목) 통합 거래소 점검 안내",
+    "title": "[완료] 12월 24일(목) 통합 거래소 점검 안내",
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16781&countryType=ko-KR"
   }
 }
